@@ -1,0 +1,60 @@
+h2{
+    color:rgb(94, 24, 160);
+    text-align:center;
+}
+.de{
+    background-color:rgb(116, 18, 207);
+    color:white;
+}
+.sub{
+    background-color:rgb(228, 30, 218);
+    color:white;
+}
+.total{
+    background-color:rgb(8, 158, 46);
+    color:white;
+}
+.perc{
+    background-color:rgb(15, 221, 66);
+    color:white;
+}
+.grade{
+    background-color:rgb(194, 98, 34);
+    color:white;
+}
+.remark{
+    background-color:rgb(21, 116, 194);
+    color:white;
+}
+.eng{
+    background-color:rgba(194, 34, 133, 0.336);
+}
+.mat{
+    background-color:rgba(8, 116, 35, 0.712);
+}
+.sci{
+    background-color:rgba(227, 231, 16, 0.959); 
+}
+.hin{
+    background-color: pink;
+}
+.ss{
+    background-color: aqua;
+}
+.avg{
+    background-color: rgba(127, 255, 212, 0.233);
+}
+table tr td:nth-child(9) {
+    color:rgb(9, 78, 9);
+}
+table tr:nth-child(n+8){
+    color:blue;
+}
+.demo{
+    display:flex;
+    gap:30px;
+
+}
+table tr:nth-child(odd) {
+    background-color: rgba(22, 91, 180, 0.123);
+}
